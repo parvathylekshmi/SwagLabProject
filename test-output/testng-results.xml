@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-11T23:27:12 IST" name="Suite" finished-at="2025-12-11T23:27:49 IST" duration-ms="37739">
+    <groups>
+    </groups>
+    <test started-at="2025-12-11T23:27:12 IST" name="Test" finished-at="2025-12-11T23:27:49 IST" duration-ms="37739">
+      <class name="testpkge.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkge.LoginTest@6150c3ec]" started-at="2025-12-11T23:27:12 IST" name="setUp" finished-at="2025-12-11T23:27:33 IST" duration-ms="21010" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.LoginTest@6150c3ec]" started-at="2025-12-11T23:27:33 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:33 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="loginTest()[pri:0, instance:testpkge.LoginTest@6150c3ec]" started-at="2025-12-11T23:27:33 IST" name="loginTest" finished-at="2025-12-11T23:27:34 IST" duration-ms="849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+      </class> <!-- testpkge.LoginTest -->
+      <class name="testpkge.HomeTest">
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:34 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:34 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="clickAllProductToCart()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:34 IST" name="clickAllProductToCart" finished-at="2025-12-11T23:27:47 IST" duration-ms="12595" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAllProductToCart -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:47 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:47 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="selectFilterTest()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:47 IST" name="selectFilterTest" finished-at="2025-12-11T23:27:47 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectFilterTest -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:47 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:47 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="swagLabsDisplayedTest()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:47 IST" name="swagLabsDisplayedTest" finished-at="2025-12-11T23:27:47 IST" duration-ms="58" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- swagLabsDisplayedTest -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:47 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:47 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="titleVerificationTest()[pri:0, instance:testpkge.HomeTest@1f2586d6]" started-at="2025-12-11T23:27:47 IST" name="titleVerificationTest" finished-at="2025-12-11T23:27:47 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleVerificationTest -->
+      </class> <!-- testpkge.HomeTest -->
+      <class name="testpkge.CheckOutTest">
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.CheckOutTest@3fc2959f]" started-at="2025-12-11T23:27:48 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:48 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="userDetailsTest()[pri:1, instance:testpkge.CheckOutTest@3fc2959f]" started-at="2025-12-11T23:27:48 IST" name="userDetailsTest" finished-at="2025-12-11T23:27:48 IST" duration-ms="387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userDetailsTest -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.CheckOutTest@3fc2959f]" started-at="2025-12-11T23:27:48 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:48 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="clickButton()[pri:2, instance:testpkge.CheckOutTest@3fc2959f]" started-at="2025-12-11T23:27:48 IST" name="clickButton" finished-at="2025-12-11T23:27:49 IST" duration-ms="719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickButton -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.CheckOutTest@3fc2959f]" started-at="2025-12-11T23:27:49 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:49 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="clickMenuButton()[pri:3, instance:testpkge.CheckOutTest@3fc2959f]" started-at="2025-12-11T23:27:49 IST" name="clickMenuButton" finished-at="2025-12-11T23:27:49 IST" duration-ms="488" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickMenuButton -->
+      </class> <!-- testpkge.CheckOutTest -->
+      <class name="testpkge.CartTest">
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.CartTest@10683d9d]" started-at="2025-12-11T23:27:47 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:47 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="clickYourCartTest()[pri:1, instance:testpkge.CartTest@10683d9d]" started-at="2025-12-11T23:27:47 IST" name="clickYourCartTest" finished-at="2025-12-11T23:27:47 IST" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickYourCartTest -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.CartTest@10683d9d]" started-at="2025-12-11T23:27:47 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:47 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="yourCartTextDisplayed()[pri:2, instance:testpkge.CartTest@10683d9d]" started-at="2025-12-11T23:27:47 IST" name="yourCartTextDisplayed" finished-at="2025-12-11T23:27:47 IST" duration-ms="54" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- yourCartTextDisplayed -->
+        <test-method is-config="true" signature="myPageClassObjectCreation()[pri:0, instance:testpkge.CartTest@10683d9d]" started-at="2025-12-11T23:27:47 IST" name="myPageClassObjectCreation" finished-at="2025-12-11T23:27:47 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myPageClassObjectCreation -->
+        <test-method signature="clickCheckOutButtonTest()[pri:3, instance:testpkge.CartTest@10683d9d]" started-at="2025-12-11T23:27:47 IST" name="clickCheckOutButtonTest" finished-at="2025-12-11T23:27:48 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickCheckOutButtonTest -->
+      </class> <!-- testpkge.CartTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
